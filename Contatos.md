@@ -1,4 +1,4 @@
-## Meio de contato: 📧📞
+## Meios de contato: 📧📞
 <p align="">
  <a href="https://www.linkedin.com/in/nunes1909/" target="_blank">
     <img height="30" src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" target="_blank">

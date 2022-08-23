@@ -11,7 +11,7 @@
 </p>
 <p align="">
  <a href="" target="_blank">
-    <img height="30" src="https://img.shields.io/badge/Discord: nunes1909 - 2877-5865F2?style=flat&logo=Discord&logoColor=white" target="_blank">
+    <img height="30" src="https://img.shields.io/badge/Discord- nunes1909%20'2877-5865F2?style=social&style=flat&logo=Discord&logoColor=black&labelColor=white" target="_blank">
   </a>
 </p>
 <p align="">

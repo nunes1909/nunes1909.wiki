@@ -11,6 +11,11 @@
 </p>
 <p align="">
  <a href="instagram.com/nunes1909/" target="_blank">
+    <img height="30" src="https://img.shields.io/badge/nunes1909 / 2877-5865F2?style=flat&logo=Discord&logoColor=white" target="_blank">
+  </a>
+</p>
+<p align="">
+ <a href="instagram.com/nunes1909/" target="_blank">
     <img height="30" src="https://img.shields.io/badge/gnunes@gmail.com-EA4335?style=flat&logo=Gmail&logoColor=white" target="_blank">
   </a>
 </p>

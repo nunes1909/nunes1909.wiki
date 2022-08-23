@@ -1,2 +1,17 @@
+## Meio de contato: 📧📞
+<p align="">
+ <a href="https://www.linkedin.com/in/nunes1909/" target="_blank">
+    <img height="30" src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" target="_blank">
+  </a>
+</p>
+<p align="">
+ <a href="instagram.com/nunes1909/" target="_blank">
+    <img height="30" src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=Instagram&logoColor=white" target="_blank">
+  </a>
+</p>
+<p align="">
+ <a href="instagram.com/nunes1909/" target="_blank">
+    <img height="30" src="https://img.shields.io/badge/gnunes@gmail.com-EA4335?style=flat&logo=Gmail&logoColor=white" target="_blank">
+  </a>
+</p>
 
-Contato

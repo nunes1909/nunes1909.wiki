@@ -5,7 +5,7 @@
   </a>
 </p>
 <p align="">
- <a href="instagram.com/nunes1909/" target="_blank">
+ <a href="https://instagram.com/nunes1909/" target="_blank">
     <img height="30" src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=Instagram&logoColor=white" target="_blank">
   </a>
 </p>

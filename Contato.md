@@ -15,7 +15,7 @@
   </a>
 </p>
 <p align="">
- <a href="instagram.com/nunes1909/" target="_blank">
+ <a href="" target="_blank">
     <img height="30" src="https://img.shields.io/badge/gnunes1909@gmail.com-EA4335?style=flat&logo=Gmail&logoColor=white" target="_blank">
   </a>
 </p>

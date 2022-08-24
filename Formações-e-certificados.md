@@ -2,6 +2,14 @@
     <img height="30" src="https://img.shields.io/badge/Formações-181717?style=flat&logo=GitHub&logoColor=white" target="_blank">
 </a> <br> 
 
+<a href="https://www.notion.so/An-lise-e-Desenvolvimento-de-Sistemas-c76c1e7f3918433e9538fa51a7a35458" target="_blank">
+    <img height="30" src="https://img.shields.io/badge/AEDES-181717?style=flat&logo=GitHub&logoColor=white" target="_blank">
+</a> <br> 
+
+<a href="https://www.notion.so/T-cnico-em-Inform-tica-para-Internet-be48495caf8940ddadc680489ad42c93" target="_blank">
+    <img height="30" src="https://img.shields.io/badge/Técnico-181717?style=flat&logo=GitHub&logoColor=white" target="_blank">
+</a> <br> 
+
 <a href="https://oval-ragdoll-914.notion.site/Forma-o-Android-com-Java-634d4a4d4e384e7eb389f12e0976d8cf" target="_blank">
     <img height="30" src="https://img.shields.io/badge/Formação Android com Java-181717?style=flat&logo=CoffeeScript&logoColor=white" target="_blank">
 </a> <br> 

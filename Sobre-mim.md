@@ -16,4 +16,4 @@
 
 #### Muita experiência como QA onde aprimorei a habilidade de enxergar possíveis erros no fluxo de usabilidade do usuário, e desenvolver e aplicar cenários de testes visando sempre a qualidade maior do produto.
 
-#### Atualmente trabalho como Desenvolvedor Android e a atuação neste cargo está me proporcionando experiência no Desenvolvimento Android onde atuo sob demanda em correções de bugs, manutenção em código legado e em novas implementações utilizando os padrões Clean Architecture com MVVM, experiência com Build Variants, manutenção e novas implementações em serviço Web Socket, manutenção em banco de dados PostgreSql e Oracle, e versionamento de código com Git e Github utilizando o padrão GitFlow.
+#### Atualmente trabalho como Desenvolvedor Android e a atuação neste cargo está me proporcionando experiência no Desenvolvimento Android onde atuo sob demanda em correções de bugs, manutenção em código legado e em novas implementações utilizando os padrões Clean Architecture com MVVM, experiência com Build Variants, manutenção em banco de dados PostgreSql e Oracle, e versionamento de código com Git e Github utilizando o padrão GitFlow.

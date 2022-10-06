@@ -1,5 +1,5 @@
 📚📱🖥
-#### Sou um Desenvolvedor Mobile, buscando competências e formação técnica em Desenvolvimento Android com Kotlin e em componentes de Arquitetura Android, utilizando os princípios SOLID e seguindo os padrões Clean Architecture e MVVM.
+#### Sou Desenvolvedor Mobile, buscando competências e formação técnica em Desenvolvimento Android com Kotlin e em componentes de Arquitetura Android, utilizando os princípios SOLID e seguindo os padrões Clean Architecture e MVVM.
 
 #### Tenho como objetivo também me capacitar ainda mais em Modularização, Desenvolvimento Mobile e Web com Flutter e em Desenvolvimento de Web APIs utilizando Kotlin Spring Boot e GoLang.
 
